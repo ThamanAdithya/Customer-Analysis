@@ -214,6 +214,14 @@ By analyzing customer demographics, purchase patterns, product preferences, and 
 
 It showcases an end-to-end data analytics workflow, combining data preparation, exploratory analysis, SQL querying, dashboard development, and business recommendations.
 
+## 👨‍💻 About Me
 
+**J. Thaman Adithya**
+
+Aspiring Data Analyst | Python | SQL | Excel | Power BI
+
+Interested in transforming data into insights and solving business problems through analytics.
+
+⭐ If you find this project interesting, feel free to explore the repository!
 
 
